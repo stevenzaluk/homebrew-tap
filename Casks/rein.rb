@@ -2,14 +2,17 @@
 # scripts/release.sh fills in the version and checksum and pushes it there;
 # change it here, not in the tap.
 cask "rein" do
-  version "0.29.0"
-  sha256 "4ce858e7c82a093e7433969878d75ef6c0e3d767a3a32d23f9e5cb36592bd128"
+  version "0.30.0"
+  sha256 "a6d8288b0c7acc6d0f625a4e5fbfca93e658ed27f9eb8eb0edf0b8255a98af6c"
 
   url "https://github.com/stevenzaluk/homebrew-tap/releases/download/rein-v#{version}/Rein-#{version}-arm64.zip"
   name "Rein"
   desc "Nord-themed app for Claude Code, a shell and a file tree"
   homepage "https://github.com/stevenzaluk/homebrew-tap"
 
+  # Rein updates itself (src/main/self-update.ts), so a plain `brew upgrade`
+  # leaves it alone; `brew upgrade --cask rein` still works.
+  auto_updates true
   depends_on arch: :arm64
   depends_on macos: :ventura
 
