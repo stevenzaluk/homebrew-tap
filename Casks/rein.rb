@@ -2,8 +2,8 @@
 # scripts/release.sh fills in the version and checksum and pushes it there;
 # change it here, not in the tap.
 cask "rein" do
-  version "0.47.0"
-  sha256 "30303bfcb79f49ce4b5c54ec542078f832c97cbf789413f2451e88c962905d16"
+  version "0.48.0"
+  sha256 "555086a4916ddd52aee59491d96ec991f23ea668f4e3899cead9d2c601d4f4d3"
 
   url "https://github.com/stevenzaluk/homebrew-tap/releases/download/rein-v#{version}/Rein-#{version}-arm64.zip"
   name "Rein"
